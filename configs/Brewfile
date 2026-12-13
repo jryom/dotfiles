@@ -2,6 +2,7 @@ tap "acsandmann/tap"
 tap "hudochenkov/sshpass"
 
 brew "acsandmann/tap/rift"
+brew "acsandmann/tap/riftborders"
 brew "bash"
 brew "coreutils"
 brew "findutils"

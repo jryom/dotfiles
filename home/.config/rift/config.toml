@@ -19,6 +19,9 @@ mode = "bsp"
 stack_offset = 10
 default_orientation = "horizontal"
 
+[settings.layout.master_stack]
+master_ratio = 0.7
+
 [settings.layout.scrolling]
 
 [settings.layout.scrolling.gestures]

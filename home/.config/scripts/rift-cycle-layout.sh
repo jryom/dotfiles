@@ -5,7 +5,8 @@ display=$(rift-cli query displays | jq -er '.[] | select(.is_active_context) | .
 current=$(rift-cli query workspace-layout --display "$display" | jq -er '.[] | select(.is_active) | .layout_mode')
 case "$current" in
 bsp) next=stack ;;
-stack) next=floating ;;
+stack) next=master_stack ;;
+master_stack) next=floating ;;
 *) next=bsp ;;
 esac
 
